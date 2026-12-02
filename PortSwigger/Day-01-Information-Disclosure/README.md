@@ -94,3 +94,10 @@ technical information through error messages.
 
 This practical was performed in an authorized training
 environment for educational purposes only.
+
+## Evidence of Lab Completion
+
+![Lab Successfully Solved](screenshots/03-lab-solved.png)
+
+Successfully completed the Information Disclosure in Error Messages lab on PortSwigger Web Security Academy.
+
