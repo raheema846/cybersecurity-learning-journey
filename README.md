@@ -52,7 +52,7 @@ practice, technical findings and continuous learning.
 | Day | Topic | Platform | Status |
 |-----|-------|----------|--------|
 | 01 | [Information Disclosure in Error Messages](PortSwigger/Day-01-Information-Disclosure/README.md) | PortSwigger | ✅ Completed |
-
+| 02 | [Information Disclosure on Debug Page](PortSwigger/Day-02-Information-Disclosure/README.md) | PortSwigger | ✅ Completed |
 
 ## 📝 Documentation
 
